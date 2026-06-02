@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    " SI",
+    "C  "
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "S": { "item": "minecraft:stick" },
+    "C": { "item": "minecraft:cobblestone" }
+  },
+  "result": {
+    "id": "elms_cable:elm_wrench",
+    "count": 1
+  }
+}

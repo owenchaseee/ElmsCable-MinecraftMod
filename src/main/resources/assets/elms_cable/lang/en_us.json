@@ -1,0 +1,9 @@
+{
+  "itemGroup.elms_cable": "Elms Cable Tab",
+  "block.elms_cable.standard_econduit": "Standard E-Conduit",
+  "item.elms_cable.standard_econduit": "Standard E-Conduit",
+  "item.elms_cable.elm_wrench": "Elm Wrench",
+  "elms_cable.configuration.title": "Elms Cable Configs",
+  "block.elms_cable.standard_item_conduit": "Standard Item Conduit",
+  "block.elms_cable.standard_fluid_conduit": "Standard Fluid Conduit"
+}

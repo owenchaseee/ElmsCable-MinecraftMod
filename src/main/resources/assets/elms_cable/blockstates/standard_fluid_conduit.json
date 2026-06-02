@@ -1,0 +1,19 @@
+{
+  "multipart": [
+    { "apply": { "model": "elms_cable:block/standard_fluid_conduit_core" } },
+
+    { "when": { "OR": [{"south": "cable"}, {"south": "machine"}] }, "apply": { "model": "elms_cable:block/standard_fluid_conduit_arm" } },
+    { "when": { "OR": [{"north": "cable"}, {"north": "machine"}] }, "apply": { "model": "elms_cable:block/standard_fluid_conduit_arm", "y": 180 } },
+    { "when": { "OR": [{"east": "cable"}, {"east": "machine"}] }, "apply": { "model": "elms_cable:block/standard_fluid_conduit_arm", "y": 270 } },
+    { "when": { "OR": [{"west": "cable"}, {"west": "machine"}] }, "apply": { "model": "elms_cable:block/standard_fluid_conduit_arm", "y": 90 } },
+    { "when": { "OR": [{"up": "cable"}, {"up": "machine"}] }, "apply": { "model": "elms_cable:block/standard_fluid_conduit_arm", "x": 90 } },
+    { "when": { "OR": [{"down": "cable"}, {"down": "machine"}] }, "apply": { "model": "elms_cable:block/standard_fluid_conduit_arm", "x": 270 } },
+
+    { "when": { "down": "machine" }, "apply": { "model": "elms_cable:block/standard_fluid_conduit_connector" } },
+    { "when": { "up": "machine" }, "apply": { "model": "elms_cable:block/standard_fluid_conduit_connector", "x": 180 } },
+    { "when": { "south": "machine" }, "apply": { "model": "elms_cable:block/standard_fluid_conduit_connector", "x": 90 } },
+    { "when": { "north": "machine" }, "apply": { "model": "elms_cable:block/standard_fluid_conduit_connector", "x": 270 } },
+    { "when": { "east": "machine" }, "apply": { "model": "elms_cable:block/standard_fluid_conduit_connector", "x": 90, "y": 270 } },
+    { "when": { "west": "machine" }, "apply": { "model": "elms_cable:block/standard_fluid_conduit_connector", "x": 90, "y": 90 } }
+  ]
+}
